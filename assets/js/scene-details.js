@@ -60,6 +60,9 @@
     if (!id) { return; }
     var el = document.getElementById(id);
     if (el && el.tagName === 'DETAILS') { el.open = true; }
+    // 2026-12-01 #compact-plan のように、窓を開くボタンに飛んできたときは、その窓を開く
+    // （ほかのページの「少人数プランについて、くわしく →」から来たとき）
+    if (el && el.hasAttribute('data-scene-dialog-open')) { el.click(); }
   }
   function openFromHash() {
     openDetails(decodeURIComponent(location.hash.slice(1)));

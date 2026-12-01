@@ -31,7 +31,7 @@
 
                 
         <link rel="stylesheet" href="/assets/wp/themes/katasho/style.css"/>
-        <link rel="stylesheet" href="/assets/css/top-v2.css?v=20261201d"/>
+        <link rel="stylesheet" href="/assets/css/top-v2.css?v=20261201h"/>
         <link rel="icon" href="/assets/wp/themes/katasho/asset/image/favicon.svg"/>
         <link rel="mask-icon" href="/assets/wp/themes/katasho/asset/image/favicon_b.svg" color="#fff"/>
 
@@ -360,14 +360,8 @@ height: 78vw;
 <dd><strong><bx-w><bx-p>9,900円</bx-p></bx-w></strong><span><bx-w><bx-p>(税込)〜/人</bx-p></bx-w></span></dd>
 </div>
 </dl>
-<details class="top-v2-formal-fold top-v2-plan-fold">
-<summary class="top-v2-formal-subtitle top-v2-formal-fold-summary"><bx-w>※ 少人数プラン（1階・20名くらいまで）なら、<bx-p>さらに</bx-p><bx-p>大人料金1,000円引き</bx-p></bx-w></summary>
-<div class="top-v2-formal-fold-body">
-<p class="top-v2-plan-lead"><bx-w><bx-p>食堂の</bx-p><bx-p>ある</bx-p><bx-p>1階の</bx-p><bx-p>エリアを</bx-p><bx-p>使う、</bx-p><bx-p>20名くらいまでの</bx-p><bx-p>プランです。</bx-p><bx-p>寝室は</bx-p><bx-p>二段ベッド</bx-p><bx-p>（1階の</bx-p><bx-p>中部屋16名くらい</bx-p>＋小部屋8名くらい）です。<bx-p>手狭でも</bx-p><bx-p>よければ、</bx-p><bx-p>布団を</bx-p><bx-p>敷いて</bx-p><bx-p>最大30名</bx-p><bx-p>（20名＋10名）です。</bx-p><bx-p>宴会・食事は</bx-p><bx-p>1階の</bx-p><bx-p>食堂です。</bx-p></bx-w></p>
-<div class="top-v2-plan-price"><bx-w>大人料金1,000円引き ＝ 平日／オフシーズン</bx-w> <strong><bx-w><bx-p>7,900円〜</bx-p></bx-w></strong><bx-w><bx-p>・土日祝／ハイシーズン</bx-p></bx-w> <span class="top-v2-nowrap"><strong>8,900円〜</strong><details class="top-v2-info top-v2-info--inline"><summary aria-label="お子さま料金の計算について"><span aria-hidden="true">i</span></summary><div class="top-v2-info-pop"><p>お子さま料金は、割引後の大人料金に子ども割引率（小学生30%OFF・3〜5歳50%OFF）を適用します。</p></div></details></span></div>
-<p class="top-v2-plan-note"><bx-w><bx-p>※ 最低利用金額は</bx-p>平日／オフシーズン39,500円<bx-p>（大人5名分）</bx-p>・土日祝／ハイシーズン62,300円<bx-p>（大人7名分）です。</bx-p></bx-w><br><bx-w><bx-p>※ 3階の</bx-p><bx-p>特大部屋は</bx-p><bx-p>使いません。</bx-p><bx-p>少人数用の</bx-p><bx-p>追加部屋は</bx-p><bx-p>1部屋まで</bx-p><bx-p>使えます</bx-p><bx-p>（17名以上は</bx-p><bx-p>無料、</bx-p><bx-p>16名以下は</bx-p><bx-p>5,000円）。</bx-p></bx-w><br><bx-w><bx-p>※ 宿泊エリアは</bx-p><bx-p>1階の</bx-p><bx-p>ため、</bx-p><bx-p>夜間の</bx-p><bx-p>フロア貸切は</bx-p><bx-p>ありません</bx-p><bx-p>（専用スペースの</bx-p><bx-p>寝室・食堂は</bx-p><bx-p>鍵つきで、</bx-p><bx-p>グループの</bx-p><bx-p>貸切です）。</bx-p></bx-w><br><bx-w><bx-p>※ 少人数プランの</bx-p><bx-p>夕食は、</bx-p><bx-p>提供型BBQ</bx-p><bx-p>（満腹コース）と</bx-p><bx-p>贅沢しず</bx-p><bx-p>おか</bx-p><bx-p>四色弁当のみです。</bx-p></bx-w><br><bx-w><bx-p>※ 予約画面では、</bx-p><bx-p>1階の</bx-p><bx-p>少人数向けの</bx-p><bx-p>プランを</bx-p><bx-p>お選びください。</bx-p></bx-w></p>
-</div>
-</details>
+<!-- 2026-12-01 少人数プランは、料金の下の1行を押すと窓が開く形に（オーナー「押したらポップアップで出てくる感じでもいい」）。ほかのページからの #compact-plan でも窓が開く（scene-details.js） -->
+<p class="top-v2-plan-open"><button type="button" class="top-v2-plan-open-btn" id="compact-plan" data-scene-dialog-open="stay-option-compact-dialog" aria-controls="stay-option-compact-dialog" data-event="option_compact_open"><bx-w>※ 少人数プラン（1階・20名くらいまで）なら、<bx-p>さらに</bx-p><bx-p>大人料金1,000円引き</bx-p></bx-w><span class="top-v2-plan-open-more"><bx-w><bx-p>くわしく</bx-p><bx-p>見る</bx-p><bx-p> →</bx-p></bx-w></span></button></p>
 </div>
 <section class="top-v2-price-simulator" aria-labelledby="option-price-simulator-title">
 <div class="top-v2-price-simulator-head">
@@ -543,7 +537,7 @@ height: 78vw;
 <div class="l-section_title--image text-center mb-5">
 <h2 class="l-section_titleText l-section_titleText--foodoption"><span class="l-section_titleImage--left"><img src="/assets/wp/themes/katasho/asset/image/play/option/title_food_image_left.png" alt="" decoding="async" ><noscript><img src="/assets/wp/themes/katasho/asset/image/play/option/title_food_image_left.png" alt="" decoding="async"></noscript></span><bx-w><bx-p>食事の</bx-p></bx-w><br class="u-sp"><bx-w><bx-p>オプション</bx-p></bx-w><span class="l-section_titleImage--right"><img src="/assets/wp/themes/katasho/asset/image/play/option/title_food_image_right.png" alt="" decoding="async" ><noscript><img src="/assets/wp/themes/katasho/asset/image/play/option/title_food_image_right.png" alt="" decoding="async"></noscript></span></h2>
 </div>
-<p class="top-v2-menu-catch"><bx-w><bx-p>お食事は、</bx-p><bx-p>予約画面で</bx-p><bx-p>選べます</bx-p>（飲み放題・生ビールも）。<bx-p>予約後の</bx-p><bx-p>変更・追加は</bx-p><bx-p>メールで</bx-p><bx-p>承ります</bx-p><bx-p>（宿泊の</bx-p><bx-p>7日前まで）。</bx-p></bx-w></p>
+<!-- 2026-12-01 見出しのすぐ下の太字の1行はやめ、カードの中か、カードの下の小さい注意書きへ（オーナー「セクションタイトルの下に載ってるのはダサい、場所も取る」） -->
 </div>
 <div class="container--fluid">
 <section class="l-section" id="foodLunch">
@@ -551,7 +545,6 @@ height: 78vw;
 <div class="text-center mb-3">
 <h3 class="top-v2-formal-subtitle top-v2-menu-heading"><bx-w><bx-p>昼食</bx-p></bx-w></h3>
 </div>
-<p class="top-v2-menu-catch"><bx-w><bx-p>お昼を</bx-p><bx-p>頼むと、</bx-p><bx-p>チェックインが</bx-p><bx-p>30分早い</bx-p><bx-p>12:30からに</bx-p><bx-p>なります。</bx-p><bx-p>着いたら、</bx-p><bx-p>まず</bx-p><bx-p>お昼ごはん。</bx-p></bx-w></p>
 
 <ul class="top-v2-menu-grid list-unstyled">
 <li class="top-v2-menu-card">
@@ -574,6 +567,7 @@ height: 78vw;
 </div>
 </li>
 </ul>
+<p class="top-v2-menu-note top-v2-menu-sharednote"><bx-w><bx-p>※ お昼を</bx-p><bx-p>頼むと、</bx-p><bx-p>チェックインが</bx-p><bx-p>30分早い</bx-p><bx-p>12:30からに</bx-p><bx-p>なります。</bx-p></bx-w></p>
 </div>
 </section>
 <section class="l-section" id="foodDinner">
@@ -581,7 +575,6 @@ height: 78vw;
 <div class="text-center mb-3">
 <h3 class="top-v2-formal-subtitle top-v2-menu-heading"><bx-w><bx-p>夕食</bx-p></bx-w></h3>
 </div>
-<p class="top-v2-menu-catch"><bx-w>BBQ・すき焼き・飲み放題は<bx-p>お子さま料金あり</bx-p>（小学生30%OFF・3〜5歳50%OFF）</bx-w><br><bx-w><bx-p>※ 少人数プランの</bx-p><bx-p>夕食は、</bx-p><bx-p>提供型BBQ</bx-p><bx-p>（満腹コース）と</bx-p><bx-p>贅沢しず</bx-p><bx-p>おか</bx-p><bx-p>四色弁当のみです</bx-p></bx-w></p>
 
 <ul class="top-v2-menu-grid list-unstyled">
 <li class="top-v2-menu-card">
@@ -591,6 +584,7 @@ height: 78vw;
 <p class="top-v2-menu-tags"><span class="top-v2-menu-pricetag"><strong><bx-w><bx-p>3,800円</bx-p></bx-w></strong><small><bx-w><bx-p>/人</bx-p><bx-p>（税込）</bx-p></bx-w></small></span><span class="top-v2-menu-condtag"><bx-w><bx-p>5人分〜</bx-p></bx-w></span></p>
 <p class="top-v2-menu-desc"><bx-w><bx-p>地元の</bx-p><bx-p>老舗精肉店の</bx-p><bx-p>厳選肉を</bx-p><bx-p>たっぷり</bx-p><bx-p>味わえる</bx-p><bx-p>BBQコース。</bx-p><bx-p>準備も</bx-p><bx-p>片付けも</bx-p><bx-p>おまかせ。</bx-p><bx-p>ガッツリ</bx-p><bx-p>食べたい方に。</bx-p></bx-w></p>
 <p class="top-v2-menu-venue"><img src="/assets/img/rooms-2026/bbq1.jpg" alt="屋根つきのウッドデッキに長いBBQテーブルが並ぶBBQ場" width="1200" height="800" loading="lazy" decoding="async"><span><bx-w><bx-p>会場は</bx-p><bx-p>屋根つきの</bx-p><bx-p>ウッドデッキ。</bx-p><bx-p>雨でも</bx-p><bx-p>できます</bx-p></bx-w></span></p>
+<p class="top-v2-menu-note"><bx-w><bx-p>※ </bx-p><bx-p>お子さま料金あり</bx-p>（小学生30%OFF・3〜5歳50%OFF）</bx-w></p>
 </div>
 </li>
 <li class="top-v2-menu-card">
@@ -599,7 +593,7 @@ height: 78vw;
 <h4 class="top-v2-menu-name"><bx-w><bx-p>【冬季限定】すき</bx-p><bx-p>焼き</bx-p></bx-w></h4>
 <p class="top-v2-menu-tags"><span class="top-v2-menu-pricetag"><strong><bx-w><bx-p>5,000円</bx-p></bx-w></strong><small><bx-w><bx-p>/人</bx-p><bx-p>（税込）</bx-p></bx-w></small></span><span class="top-v2-menu-condtag"><bx-w><bx-p>5人分〜</bx-p></bx-w></span></p>
 <p class="top-v2-menu-desc"><bx-w><bx-p>地元の</bx-p><bx-p>老舗精肉店の</bx-p><bx-p>厳選肉を</bx-p><bx-p>たっぷり</bx-p><bx-p>味わえる</bx-p><bx-p>すき</bx-p><bx-p>焼きコース。</bx-p><bx-p>じっくりと</bx-p><bx-p>お肉の</bx-p><bx-p>味を</bx-p><bx-p>堪能したい方に。</bx-p></bx-w></p>
-<p class="top-v2-menu-note"><bx-w><bx-p>※11月から</bx-p><bx-p>3月までの</bx-p><bx-p>期間限定メニューと</bx-p><bx-p>なります。</bx-p></bx-w></p>
+<p class="top-v2-menu-note"><bx-w><bx-p>※11月から</bx-p><bx-p>3月までの</bx-p><bx-p>期間限定メニューと</bx-p><bx-p>なります。</bx-p></bx-w><br><bx-w><bx-p>※ </bx-p><bx-p>お子さま料金あり</bx-p>（小学生30%OFF・3〜5歳50%OFF）</bx-w><br><bx-w><bx-p>※ 少人数プランでは</bx-p><bx-p>頼めません</bx-p></bx-w></p>
 </div>
 </li>
 </ul>
@@ -612,7 +606,7 @@ height: 78vw;
 <h4 class="top-v2-menu-name"><bx-w><bx-p>林間学校式カレー</bx-p></bx-w></h4>
 <p class="top-v2-menu-tags"><span class="top-v2-menu-pricetag"><strong><bx-w><bx-p>2,000円</bx-p></bx-w></strong><small><bx-w><bx-p>/人</bx-p><bx-p>（税込）</bx-p></bx-w></small></span><span class="top-v2-menu-condtag"><bx-w><bx-p>5人分〜</bx-p></bx-w></span></p>
 <p class="top-v2-menu-desc"><bx-w><bx-p>みんなで</bx-p><bx-p>作ろう！</bx-p><bx-p>林間学校気分を</bx-p><bx-p>味わいたい方に。</bx-p><bx-p>サラダと</bx-p><bx-p>デザート、</bx-p><bx-p>飲み物も</bx-p><bx-p>付いています！</bx-p></bx-w></p>
-<p class="top-v2-menu-note"><bx-w><bx-p>※お客様自身で</bx-p><bx-p>調理を</bx-p><bx-p>していただく</bx-p><bx-p>必要が</bx-p><bx-p>あります。</bx-p></bx-w></p>
+<p class="top-v2-menu-note"><bx-w><bx-p>※お客様自身で</bx-p><bx-p>調理を</bx-p><bx-p>していただく</bx-p><bx-p>必要が</bx-p><bx-p>あります。</bx-p></bx-w><br><bx-w><bx-p>※ 少人数プランでは</bx-p><bx-p>頼めません</bx-p></bx-w></p>
 </div>
 </li>
 <li class="top-v2-menu-card">
@@ -693,6 +687,7 @@ height: 78vw;
 </div></li>
 -->
 </ul>
+<p class="top-v2-menu-note top-v2-menu-sharednote"><bx-w><bx-p>※ お食事は、</bx-p><bx-p>予約画面で</bx-p><bx-p>選べます</bx-p>（飲み放題・生ビールも）。<bx-p>予約後の</bx-p><bx-p>変更・追加は</bx-p><bx-p>メールで</bx-p><bx-p>承ります</bx-p><bx-p>（宿泊の</bx-p><bx-p>7日前まで）。</bx-p></bx-w></p>
 </div>
 </section>
 </div>
@@ -778,10 +773,10 @@ height: 78vw;
 <div class="l-section_title text-center mb-5">
 <h2 class="l-section_titleText--sub"><bx-w><bx-p>宿泊の</bx-p><bx-p>オプション</bx-p></bx-w></h2>
 </div>
-<p class="top-v2-stayoption-lead"><bx-w><bx-p>人数や</bx-p><bx-p>過ごし方に</bx-p><bx-p>合わせて、</bx-p><bx-p>スタンダードプランの</bx-p><bx-p>部屋分けや</bx-p><bx-p>少人数プランを</bx-p><bx-p>選べます。</bx-p></bx-w></p>
+<p class="top-v2-stayoption-lead"><bx-w><bx-p>スタンダードプランは、</bx-p><bx-p>中部屋・</bx-p><bx-p>小部屋を</bx-p><bx-p>足して</bx-p><bx-p>部屋を</bx-p><bx-p>分けられます。</bx-p><bx-p>少人数プランは、</bx-p><bx-p>上の</bx-p></bx-w><a class="top-v2-inline-link" href="#compact-plan"><bx-w><bx-p>料金の</bx-p><bx-p>ご案内</bx-p></bx-w></a><bx-w><bx-p>を</bx-p><bx-p>ご覧ください。</bx-p></bx-w></p>
 <ul class="top-v2-menu-grid top-v2-stayoption-grid list-unstyled">
 <li class="top-v2-menu-card top-v2-stayoption-card">
-<figure class="top-v2-menu-photo"><img src="/assets/img/room-futon-real.jpg" alt="教室に布団を並べた特大部屋" width="1200" height="900" decoding="async" loading="lazy"></figure>
+<figure class="top-v2-menu-photo"><img src="/assets/img/rooms-2026/s3f2.jpg" alt="木の二段ベッドが並ぶ、もと3年教室の宿泊部屋" width="1200" height="800" decoding="async" loading="lazy"></figure>
 <div class="top-v2-menu-body">
 <h3 class="top-v2-menu-name"><bx-w><bx-p>部屋分けオプション</bx-p></bx-w></h3>
 <p class="top-v2-menu-tags"><span class="top-v2-menu-pricetag"><strong><bx-w><bx-p>5,000円</bx-p></bx-w></strong><small><bx-w><bx-p>/追加1部屋</bx-p></bx-w></small></span><span class="top-v2-menu-condtag"><bx-w><bx-p>17名以上は</bx-p><bx-p>1部屋無料</bx-p></bx-w></span></p>
@@ -789,59 +784,7 @@ height: 78vw;
 <button type="button" class="top-v2-scene-detailbtn top-v2-stayoption-detail" data-scene-dialog-open="stay-option-room-dialog" aria-controls="stay-option-room-dialog"><bx-w><bx-p>部屋割りを</bx-p><bx-p>詳しく</bx-p><bx-p>見る</bx-p></bx-w></button>
 </div>
 </li>
-<li class="top-v2-menu-card top-v2-stayoption-card">
-<figure class="top-v2-menu-photo"><img src="/assets/img/rooms-2026/shokudo.jpg" alt="長机と大型テレビ、卓球台が並ぶ食堂" width="1200" height="800" decoding="async" loading="lazy"></figure>
-<div class="top-v2-menu-body">
-<h3 class="top-v2-menu-name"><bx-w><bx-p>少人数プラン</bx-p></bx-w></h3>
-<p class="top-v2-menu-tags"><span class="top-v2-menu-pricetag"><strong><bx-w><bx-p>大人1,000円引き</bx-p></bx-w></strong></span><span class="top-v2-menu-condtag"><bx-w><bx-p>1階・20名くらいまで</bx-p></bx-w></span></p>
-<p class="top-v2-menu-desc"><bx-w><bx-p>宴会・食事は</bx-p><bx-p>1階の</bx-p><bx-p>食堂です。</bx-p><bx-p>寝室は</bx-p><bx-p>二段ベッド</bx-p><bx-p>（1階の</bx-p><bx-p>中部屋16名くらい</bx-p>＋小部屋8名くらい）です。</bx-w></p>
-<button type="button" class="top-v2-scene-detailbtn top-v2-stayoption-detail" data-scene-dialog-open="stay-option-compact-dialog" aria-controls="stay-option-compact-dialog"><bx-w><bx-p>定員と</bx-p><bx-p>条件を</bx-p><bx-p>詳しく</bx-p><bx-p>見る</bx-p></bx-w></button>
-</div>
-</li>
 </ul>
-<!-- 2026-11-25 第4弾：少人数プランとスタンダードプランの比べ表（どちらにするか迷う人向け）。数字・文はこのページと site.json にあるものだけ -->
-<div class="top-v2-plan-compare" id="plan-compare">
-<h3 class="top-v2-plan-compare-title"><bx-w><bx-p>少人数プランと</bx-p><bx-p>スタンダードプラン、</bx-p><bx-p>どっちに</bx-p><bx-p>する？</bx-p></bx-w></h3>
-<p class="top-v2-plan-compare-lead"><bx-w><bx-p>20名くらいまでで、</bx-p><bx-p>1階の</bx-p><bx-p>二段ベッドで</bx-p><bx-p>よければ</bx-p></bx-w><strong><bx-w><bx-p>少人数プラン</bx-p></bx-w></strong><bx-w>（大人1,000円引き）。<bx-p>特大部屋に</bx-p><bx-p>布団を</bx-p><bx-p>並べて</bx-p><bx-p>泊まりたいなら、</bx-p></bx-w><strong><bx-w><bx-p>スタンダードプラン</bx-p></bx-w></strong>。</p>
-<table>
-<thead><tr><th scope="col"><span class="top-v2-sr-only"><bx-w><bx-p>項目</bx-p></bx-w></span></th><th scope="col"><bx-w><bx-p>少人数プラン</bx-p></bx-w><small><span class="top-v2-nowrap">1階・</span><span class="top-v2-nowrap">20名くらいまで</span></small></th><th scope="col"><bx-w><bx-p>スタンダードプラン</bx-p></bx-w><small><bx-w><bx-p>3階・</bx-p><bx-p>特大部屋</bx-p></bx-w></small></th></tr></thead>
-<tbody>
-<tr><th scope="row"><bx-w><bx-p>人数の</bx-p><bx-p>目安</bx-p></bx-w></th><td><bx-w><bx-p>20名くらいまで</bx-p><bx-p>（手狭でも</bx-p><bx-p>よければ、</bx-p><bx-p>布団を</bx-p><bx-p>敷いて</bx-p><bx-p>最大30名）</bx-p></bx-w></td><td><bx-w><bx-p>特大部屋の</bx-p><bx-p>目安25名</bx-p><bx-p>（中部屋・</bx-p><bx-p>小部屋を</bx-p><bx-p>追加できます）</bx-p></bx-w></td></tr>
-<tr><th scope="row"><bx-w><bx-p>大人1人あたり</bx-p></bx-w></th><td><bx-w>平日／オフシーズン 7,900円〜</bx-w><br><bx-w>土日祝／ハイシーズン 8,900円〜</bx-w><br><bx-w><bx-p>（スタンダードから</bx-p><bx-p>1,000円引き）</bx-p></bx-w></td><td><bx-w>平日／オフシーズン 8,900円〜</bx-w><br><bx-w>土日祝／ハイシーズン 9,900円〜</bx-w></td></tr>
-<tr><th scope="row"><bx-w><bx-p>寝る</bx-p><bx-p>所</bx-p></bx-w></th><td><bx-w><bx-p>二段ベッド</bx-p><bx-p>（1階の</bx-p><bx-p>中部屋16名くらい</bx-p><bx-p>＋小部屋8名くらい）</bx-p></bx-w></td><td><bx-w><bx-p>基本は</bx-p><bx-p>特大部屋1室に</bx-p><bx-p>布団を</bx-p><bx-p>並べます</bx-p><bx-p>（雑魚寝）</bx-p></bx-w></td></tr>
-<tr><th scope="row"><bx-w><bx-p>宴会・食事</bx-p></bx-w></th><td><bx-w><bx-p>1階の</bx-p><bx-p>食堂</bx-p><bx-p>（時間の</bx-p><bx-p>決まりは</bx-p><bx-p>ありません）</bx-p></bx-w></td><td><bx-w><bx-p>夜は、</bx-p><bx-p>特大部屋で</bx-p><bx-p>宴会</bx-p></bx-w></td></tr>
-</tbody>
-<tbody class="top-v2-plan-compare-more" id="plan-compare-more">
-<tr><th scope="row"><bx-w><bx-p>最低利用金額</bx-p></bx-w></th><td><bx-w>平日／オフシーズン 39,500円<bx-p>（大人5名分）</bx-p></bx-w><br><bx-w>土日祝／ハイシーズン 62,300円<bx-p>（大人7名分）</bx-p></bx-w></td><td><bx-w>平日／オフシーズン 44,500円<bx-p>（大人5名分）</bx-p></bx-w><br><bx-w>土日祝／ハイシーズン 69,300円<bx-p>（大人7名分）</bx-p></bx-w></td></tr>
-<tr><th scope="row"><bx-w><bx-p>泊まる</bx-p><bx-p>場所</bx-p></bx-w></th><td><bx-w><bx-p>南棟1階</bx-p><bx-p>（食堂の</bx-p><bx-p>ある</bx-p><bx-p>1階の</bx-p><bx-p>エリア）。</bx-p><bx-p>3階の</bx-p><bx-p>特大部屋は</bx-p><bx-p>使いません</bx-p></bx-w></td><td><bx-w><bx-p>3階・</bx-p><bx-p>特大部屋</bx-p></bx-w></td></tr>
-<tr><th scope="row"><bx-w><bx-p>夜</bx-p></bx-w></th><td><bx-w><bx-p>専用スペース</bx-p><bx-p>（寝室・食堂）は</bx-p><bx-p>鍵つきで、</bx-p><bx-p>グループの</bx-p><bx-p>貸切です。</bx-p><bx-p>1階全体の</bx-p><bx-p>貸切ではありません</bx-p><bx-p>（玄関に</bx-p><bx-p>近く、</bx-p><bx-p>通る</bx-p><bx-p>人は</bx-p><bx-p>います）。</bx-p><bx-p>トイレは</bx-p><bx-p>1階の</bx-p><bx-p>トイレを</bx-p><bx-p>共用します</bx-p></bx-w></td><td><bx-w><bx-p>泊まる</bx-p><bx-p>フロアは</bx-p><bx-p>夜間グループ貸切</bx-p><bx-p>（同じ</bx-p><bx-p>フロアに、</bx-p><bx-p>ほかの</bx-p><bx-p>グループは</bx-p><bx-p>泊まりません）</bx-p></bx-w></td></tr>
-<tr><th scope="row"><bx-w><bx-p>カラオケ・映画</bx-p></bx-w></th><td><bx-w><bx-p>食堂の</bx-p><bx-p>大型モニターで</bx-p><bx-p>（カラオケの</bx-p><bx-p>ときは</bx-p><bx-p>窓を</bx-p><bx-p>閉めてください）</bx-p></bx-w></td><td><bx-w><bx-p>特大部屋で、</bx-p><bx-p>大画面と</bx-p><bx-p>本格DAMの</bx-p><bx-p>カラオケ</bx-p></bx-w></td></tr>
-<tr><th scope="row"><bx-w><bx-p>自分で</bx-p><bx-p>料理</bx-p></bx-w></th><td><bx-w><bx-p>食堂の</bx-p><bx-p>調理設備を</bx-p><bx-p>使えます</bx-p><bx-p>（食材の</bx-p><bx-p>持ち込みOK）</bx-p></bx-w></td><td><bx-w><bx-p>調理室を</bx-p><bx-p>1室</bx-p><bx-p>使えます</bx-p><bx-p>（グループの</bx-p><bx-p>貸切）</bx-p></bx-w></td></tr>
-<tr><th scope="row"><bx-w><bx-p>夕食で</bx-p><bx-p>頼める</bx-p><bx-p>もの</bx-p></bx-w></th><td><span class="top-v2-nowrap">提供型BBQ（満腹コース）</span><bx-w><bx-p>・</bx-p></bx-w><span class="top-v2-nowrap">贅沢しずおか四色弁当</span></td><td><span class="top-v2-nowrap">提供型BBQ（満腹コース）</span><bx-w><bx-p>・</bx-p></bx-w><span class="top-v2-nowrap">【冬季限定】すき焼き</span><bx-w><bx-p>・</bx-p></bx-w><span class="top-v2-nowrap">林間学校式カレー</span><bx-w><bx-p>・</bx-p></bx-w><span class="top-v2-nowrap">贅沢しずおか四色弁当</span></td></tr>
-<tr><th scope="row"><bx-w><bx-p>追加の</bx-p><bx-p>部屋</bx-p></bx-w></th><td><bx-w><bx-p>1部屋まで</bx-p><bx-p>（17名以上は</bx-p><bx-p>無料、</bx-p><bx-p>16名以下は</bx-p><bx-p>5,000円）</bx-p></bx-w></td><td><bx-w><bx-p>1部屋5,000円</bx-p><bx-p>（17名以上は</bx-p><bx-p>1部屋無料）。</bx-p><bx-p>特大部屋と</bx-p><bx-p>あわせて</bx-p><bx-p>最大3部屋</bx-p></bx-w></td></tr>
-</tbody>
-</table>
-<p class="top-v2-plan-compare-more-wrap"><button type="button" class="top-v2-plan-compare-toggle" aria-expanded="true" aria-controls="plan-compare-more" data-event="option_plan_compare_more" hidden><bx-w><bx-p>ほかの</bx-p><bx-p>違いも</bx-p><bx-p>見る</bx-p><bx-p>（7つ）</bx-p></bx-w></button></p>
-<script>
-/* 2026-11-27 比べ表は最初は4行だけ見せ、残り7行は押すと開く（オーナー「文字が多い」）。JSが動かないときは全部見えたまま。
-   場面ページの「くわしく比べる →」（#plan-compare）から来たときは開いたまま */
-(function () {
-  var more = document.getElementById('plan-compare-more');
-  var btn = document.querySelector('.top-v2-plan-compare-toggle');
-  if (!more || !btn) { return; }
-  function set(open) {
-    more.hidden = !open;
-    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    btn.textContent = open ? 'ほかの違いをとじる' : 'ほかの違いも見る（7つ）';
-  }
-  btn.hidden = false;
-  set(location.hash === '#plan-compare');
-  btn.addEventListener('click', function () { set(more.hidden); });
-  window.addEventListener('hashchange', function () { if (location.hash === '#plan-compare') { set(true); } });
-})();
-</script>
-<p class="top-v2-plan-compare-note"><bx-w><bx-p>少人数プランに</bx-p><bx-p>する</bx-p><bx-p>ときは、</bx-p><bx-p>予約画面で</bx-p><bx-p>1階の</bx-p><bx-p>少人数向けの</bx-p><bx-p>プランを</bx-p><bx-p>選んでください。</bx-p></bx-w></p>
-</div>
 </div>
 </section>
 
@@ -890,43 +833,27 @@ height: 78vw;
 <div class="top-v2-playdialog-sheet">
 <h3 class="top-v2-playdialog-title" id="stayOptionCompactDialogTitle"><bx-w><bx-p>少人数プラン</bx-p></bx-w></h3>
 <div class="top-v2-scenedialog-body">
-<img class="top-v2-stayoption-dialog-photo" src="/assets/img/rooms-2026/shokudo.jpg" alt="長机と大型テレビ、卓球台が並ぶ食堂" width="1200" height="800" loading="lazy">
 <p class="top-v2-scenedialog-lead"><bx-w><bx-p>食堂の</bx-p><bx-p>ある</bx-p><bx-p>1階の</bx-p><bx-p>エリアを</bx-p><bx-p>使う、</bx-p><bx-p>20名くらいまでの</bx-p><bx-p>割引プランです。</bx-p></bx-w></p>
-<div class="top-v2-scenedialog-block top-v2-scenedialog-block--compact">
-<h4><bx-w><bx-p>寝る</bx-p><bx-p>場所と</bx-p><bx-p>定員</bx-p></bx-w></h4>
-<div class="top-v2-shower-photos top-v2-realroom-photos">
+<!-- 2026-12-01 文字ばかりで分かりにくい（オーナー）→ スタンダードプランとの違いだけを、イラスト4つで（絵は予約までの流れのアイコンと同じタッチ。Codex で作った） -->
+<div class="top-v2-plan-price"><span class="top-v2-plan-price-head"><bx-w><bx-p>大人料金1,000円引き</bx-p></bx-w></span><span class="top-v2-nowrap">平日／オフシーズン <strong>7,900円〜</strong></span><bx-w><bx-p>・</bx-p></bx-w><span class="top-v2-nowrap">土日祝／ハイシーズン <strong>8,900円〜</strong><details class="top-v2-info top-v2-info--inline"><summary aria-label="お子さま料金の計算について"><span aria-hidden="true">i</span></summary><div class="top-v2-info-pop"><p>お子さま料金は、割引後の大人料金に子ども割引率（小学生30%OFF・3〜5歳50%OFF）を適用します。</p></div></details></span></div>
+<p class="top-v2-plan-diff-lead"><bx-w><bx-p>スタンダードプランとの</bx-p><bx-p>違いは、</bx-p><bx-p>この</bx-p><bx-p>4つです。</bx-p></bx-w></p>
+<ul class="top-v2-plan-diff list-unstyled">
+<li><img src="/assets/img/compact-icons/bunk.png" alt="" width="256" height="256" loading="lazy" decoding="async"><p><b><bx-w><bx-p>寝る</bx-p><bx-p>所</bx-p></bx-w></b><bx-w><bx-p>1階の</bx-p><bx-p>二段ベッド</bx-p></bx-w><small><bx-w><bx-p>中部屋16名くらい</bx-p><bx-p>＋小部屋8名くらい</bx-p></bx-w></small></p></li>
+<li><img src="/assets/img/compact-icons/dining.png" alt="" width="256" height="256" loading="lazy" decoding="async"><p><b><bx-w><bx-p>宴会・食事</bx-p></bx-w></b><bx-w><bx-p>1階の</bx-p><bx-p>食堂</bx-p></bx-w><small><bx-w><bx-p>カラオケ・映画も、</bx-p><bx-p>食堂の</bx-p><bx-p>大型モニターで</bx-p></bx-w></small></p></li>
+<li><img src="/assets/img/compact-icons/dinner.png" alt="" width="256" height="256" loading="lazy" decoding="async"><p><b><bx-w><bx-p>夕食</bx-p></bx-w></b><bx-w><bx-p>BBQと</bx-p><bx-p>四色弁当だけ</bx-p></bx-w><small><bx-w><bx-p>すき焼き・カレーは</bx-p><bx-p>頼めません</bx-p></bx-w></small></p></li>
+<li><img src="/assets/img/compact-icons/key.png" alt="" width="256" height="256" loading="lazy" decoding="async"><p><b><bx-w><bx-p>夜</bx-p></bx-w></b><bx-w><bx-p>寝室と</bx-p><bx-p>食堂は</bx-p><bx-p>貸切</bx-p></bx-w><small><bx-w><bx-p>1階全体の</bx-p><bx-p>貸切ではありません</bx-p></bx-w></small></p></li>
+</ul>
+<div class="top-v2-shower-photos top-v2-realroom-photos top-v2-plan-diff-photos">
+<figure class="top-v2-plan-diff-photo--wide"><img src="/assets/img/rooms-2026/shokudo.jpg" alt="長机と大型テレビ、卓球台が並ぶ1階の食堂" width="1200" height="800" loading="lazy" decoding="async"><figcaption><bx-w><bx-p>1階の</bx-p><bx-p>食堂</bx-p><bx-p>（宴会・食事）</bx-p></bx-w></figcaption></figure>
 <figure><img src="/assets/img/rooms-2026/s1f1.jpg" alt="黒い二段ベッドが並ぶ南棟一階の宿泊部屋" width="1200" height="800" loading="lazy" decoding="async"><figcaption><bx-w><bx-p>1階の</bx-p><bx-p>中部屋</bx-p><bx-p>（二段ベッド）</bx-p></bx-w></figcaption></figure>
 <figure><img src="/assets/img/rooms-2026/s1f2.jpg" alt="木の二段ベッドが並ぶ南棟一階の小部屋" width="1200" height="800" loading="lazy" decoding="async"><figcaption><bx-w><bx-p>1階の</bx-p><bx-p>小部屋</bx-p><bx-p>（二段ベッド）</bx-p></bx-w></figcaption></figure>
 </div>
-<ul class="top-v2-scenedialog-list">
-<li><bx-w><bx-p>寝室は</bx-p><bx-p>二段ベッド</bx-p><bx-p>（1階の</bx-p><bx-p>中部屋16名くらい</bx-p><bx-p>＋小部屋8名くらい）</bx-p></bx-w></li>
-<li><bx-w><bx-p>手狭でも</bx-p><bx-p>よければ、</bx-p><bx-p>布団を</bx-p><bx-p>敷いて</bx-p><bx-p>最大30名</bx-p><bx-p>（20名＋10名）</bx-p></bx-w></li>
-<li><bx-w><bx-p>宴会・食事は</bx-p><bx-p>1階の</bx-p><bx-p>食堂</bx-p></bx-w></li>
-<li><bx-w><bx-p>カラオケ・映画鑑賞は、</bx-p><bx-p>食堂の</bx-p><bx-p>大型モニターで</bx-p></bx-w></li>
-<li><bx-w><bx-p>専用スペース</bx-p><bx-p>（寝室・食堂）は</bx-p><bx-p>鍵つきで、</bx-p><bx-p>グループの</bx-p><bx-p>貸切です</bx-p><bx-p>（1階全体の</bx-p><bx-p>貸切ではありません）</bx-p></bx-w></li>
-<li><bx-w><bx-p>トイレは</bx-p><bx-p>1階の</bx-p><bx-p>トイレ</bx-p><bx-p>（共用）です</bx-p></bx-w></li>
-<li><bx-w><bx-p>食堂の</bx-p><bx-p>調理設備を</bx-p><bx-p>使えます</bx-p><bx-p>（食材の</bx-p><bx-p>持ち込みOK）</bx-p></bx-w></li>
-<li><bx-w><bx-p>宴会・</bx-p><bx-p>カラオケは</bx-p><bx-p>時間の</bx-p><bx-p>決まりなし</bx-p><bx-p>（カラオケの</bx-p><bx-p>ときは</bx-p><bx-p>窓を</bx-p><bx-p>閉めてください）</bx-p></bx-w></li>
-</ul>
-</div>
-<div class="top-v2-scenedialog-block">
-<h4><bx-w><bx-p>料金と</bx-p><bx-p>利用条件</bx-p></bx-w></h4>
-<ul class="top-v2-scenedialog-list">
-<li><bx-w><bx-p>大人料金は</bx-p><bx-p>スタンダードプランから</bx-p><bx-p>1,000円引き</bx-p></bx-w></li>
-<li><bx-w>最低利用金額：平日／オフシーズン39,500円、土日祝／ハイシーズン62,300円</bx-w></li>
-<li><bx-w><bx-p>3階の</bx-p><bx-p>特大部屋は</bx-p><bx-p>使いません</bx-p></bx-w></li>
-<li><bx-w><bx-p>少人数用の</bx-p><bx-p>追加部屋は</bx-p><bx-p>1部屋まで</bx-p><bx-p>（17名以上は</bx-p><bx-p>無料、</bx-p><bx-p>16名以下は</bx-p><bx-p>5,000円）</bx-p></bx-w></li>
-<li><bx-w><bx-p>1階の</bx-p><bx-p>ため夜間の</bx-p><bx-p>フロア貸切なし</bx-p><bx-p>（お部屋は</bx-p><bx-p>グループごと</bx-p><bx-p>専有）</bx-p></bx-w></li>
-<li><bx-w><bx-p>夕食オプションは</bx-p>提供型BBQ・四色弁当のみ</bx-w></li>
-</ul>
-</div>
-<p class="top-v2-scenedialog-caption"><bx-w><bx-p>予約画面では、</bx-p><bx-p>1階の</bx-p><bx-p>少人数向けの</bx-p><bx-p>プランを</bx-p><bx-p>お選びください。</bx-p></bx-w></p>
-<div class="top-v2-scenedialog-actions"><a class="top-v2-btn-outline top-v2-btn-outline--sm" href="#price"><bx-w><bx-p>料金を</bx-p><bx-p>確認する</bx-p></bx-w></a></div>
+<p class="top-v2-plan-note"><bx-w><bx-p>※ 20名くらいまで</bx-p><bx-p>（手狭でも</bx-p><bx-p>よければ、</bx-p><bx-p>布団を</bx-p><bx-p>敷いて</bx-p><bx-p>最大30名）。</bx-p></bx-w><br><bx-w><bx-p>※ 最低利用金額は、</bx-p>平日／オフシーズン39,500円・土日祝／ハイシーズン62,300円です。</bx-w><br><bx-w><bx-p>※ 追加の</bx-p><bx-p>部屋は</bx-p><bx-p>1部屋まで</bx-p><bx-p>（17名以上は</bx-p><bx-p>無料、</bx-p><bx-p>16名以下は</bx-p><bx-p>5,000円）。</bx-p></bx-w><br><bx-w><bx-p>※ 予約画面では、</bx-p><bx-p>1階の</bx-p><bx-p>少人数向けの</bx-p><bx-p>プランを</bx-p><bx-p>お選びください。</bx-p></bx-w></p>
 </div>
 <button type="button" class="top-v2-playdialog-closebtn" data-scene-dialog-close aria-label="閉じる"><span aria-hidden="true">×</span></button>
 </div>
 </dialog>
-<script src="/assets/js/scene-details.js?v=20261201a" defer></script>
+<script src="/assets/js/scene-details.js?v=20261201b" defer></script>
 <section class="l-section l-faq" id="faq">
 <div class="l-faq_bg">
 <div class="l-faq_bgLeft"><img src="/assets/wp/themes/katasho/asset/image/faq_bg_left.png" alt="" decoding="async" loading="lazy" ><noscript><img src="/assets/wp/themes/katasho/asset/image/faq_bg_left.png" alt="" decoding="async"></noscript></div>

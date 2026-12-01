@@ -15552,3 +15552,42 @@ bx-w, bx-p { display: inline; }
 /* 2026-12-01 部屋分けオプションの料金の表（布団の絵の図をやめた）。上の1行と、表の間の余白 */
 .top-v2-roomprice-lead { margin: 0 0 10px; font-weight: 700; text-align: center; }
 .top-v2-roomprice { margin-bottom: 18px; }
+
+/* 2026-12-01 料金のご案内の中の比べ表（カード2枚をやめて表ひとつに）。
+   表の上に、2つのプランの写真を小さく並べる（左が少人数・右がスタンダード＝表の列と同じ順）。下にボタン2つ */
+.top-v2-plan-compare-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 560px; margin: 4px auto 14px; }
+.top-v2-plan-compare-photos figure { margin: 0; min-width: 0; }
+.top-v2-plan-compare-photos img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; }
+.top-v2-plan-compare-photos figcaption { margin-top: 6px; font-size: 12px; line-height: 1.5; color: #665a4a; text-align: center; }
+.top-v2-plan-compare-photos figcaption b { display: block; color: #2f7890; font-size: 13px; }
+.top-v2-plan-compare-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; margin: 4px 0 6px; }
+.top-v2-plan-compare-actions .top-v2-scene-detailbtn { margin-top: 0; text-decoration: none; }
+/* 2026-12-01 比べ表の下の2つは、丸いボタンを3つ縦に重ねると重たいので、文字のリンクに */
+.top-v2-plan-compare-actions { gap: 6px 18px; font-size: 14px; font-weight: 700; }
+.top-v2-plan-compare-textbtn { padding: 0; border: 0; background: none; color: #2f7890; font: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.top-v2-plan-compare-textbtn:focus-visible { outline: 2px solid #2f7890; outline-offset: 3px; border-radius: 4px; }
+
+/* 2026-12-01 料金のご案内の「少人数プラン」の折りたたみ：スタンダードプランとの違いを、イラスト4つで（スマホ2列・PC4列） */
+.top-v2-plan-diff-lead { margin: 14px 0 8px; font-weight: 700; text-align: center; color: #2f7890; }
+.top-v2-plan-diff { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 0 0 4px; padding: 0; }
+.top-v2-plan-diff li { min-width: 0; padding: 10px 8px 12px; background: #fffaf0; border: 1px solid rgba(47, 120, 144, 0.18); border-radius: 12px; text-align: center; }
+.top-v2-plan-diff img { display: block; width: 72px; height: 72px; margin: 0 auto 6px; object-fit: contain; }
+.top-v2-plan-diff p { margin: 0; font-size: 14px; font-weight: 700; line-height: 1.5; color: #2e2518; }
+.top-v2-plan-diff b { display: block; margin-bottom: 2px; font-size: 12px; color: #2f7890; }
+.top-v2-plan-diff small { display: block; margin-top: 4px; font-size: 11.5px; font-weight: 500; line-height: 1.5; color: #665a4a; }
+@media (min-width: 768px) {
+  .top-v2-plan-diff { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .top-v2-plan-diff img { width: 84px; height: 84px; }
+}
+
+/* 2026-12-01 料金の下の「少人数プラン…1,000円引き」は、押すと窓が開くボタンに（前の折りたたみと同じ見た目の枠） */
+.top-v2-plan-open { margin: 14px 0 0; }
+.top-v2-plan-open-btn { display: block; width: 100%; padding: 12px 14px; border: 1.5px solid #b9d0da; border-radius: 12px; background: #fff; color: #2f7890; font: inherit; font-size: 15px; font-weight: 900; line-height: 1.6; text-align: center; cursor: pointer; }
+.top-v2-plan-open-more { display: block; margin-top: 4px; font-size: 13px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+@media (hover: hover) { .top-v2-plan-open-btn:hover { border-color: #2f7890; } }
+.top-v2-plan-open-btn:focus-visible { outline: 2px solid #2f7890; outline-offset: 3px; }
+.top-v2-plan-diff-photos { margin-top: 14px; }
+#stay-option-compact-dialog .top-v2-plan-price { margin: 6px 0 0; text-align: center; }
+#stay-option-compact-dialog .top-v2-plan-price-head { display: block; margin-bottom: 2px; }
+/* 2026-12-01 少人数プランの窓：食堂の写真を横いっぱいに、その下に寝室2枚（オーナー「食堂の画像も」） */
+.top-v2-plan-diff-photos .top-v2-plan-diff-photo--wide { grid-column: 1 / -1; }
