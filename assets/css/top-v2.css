@@ -15548,3 +15548,7 @@ bx-w, bx-p { display: inline; }
 
 /* 2026-12-01 遊びのカードの詳しい窓：説明は左寄せ（何行もある文は、真ん中寄せだと読みにくい。オーナー「文章量が多すぎて読みづらい」） */
 .top-v2-playdialog .top-v2-playdialog-note { text-align: left; }
+
+/* 2026-12-01 部屋分けオプションの料金の表（布団の絵の図をやめた）。上の1行と、表の間の余白 */
+.top-v2-roomprice-lead { margin: 0 0 10px; font-weight: 700; text-align: center; }
+.top-v2-roomprice { margin-bottom: 18px; }
