@@ -324,7 +324,7 @@
   var HIGH_SEASON = (window.KATASHO_DATA && window.KATASHO_DATA.highSeason) || {};
   var SEASON_HINT_PARTS = [
     ['夏休み ' + (HIGH_SEASON.summer || '7/15〜9/30')], '・',
-    ['春休み ' + (HIGH_SEASON.spring || '2/1〜4/10')], '・GW・',
+    ['春休み ' + (HIGH_SEASON.spring || '2/1〜4/10')], '・ゴールデンウィーク・',
     ['年末年始 ' + (HIGH_SEASON.yearEnd || '12/28〜1/3')], ' は、平日も '
   ];
   function setupSeasonHint() {

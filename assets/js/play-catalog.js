@@ -72,7 +72,7 @@
     var noteText = item.dataset.note || '';
     if (item.dataset.place === '特大部屋') {
       // 2026-11-25 オーナー確認：カラオケ・映画は少人数プランでも食堂の大型モニターでできる（カードの data-compact-note を優先）
-      var compactRoomNote = item.dataset.compactNote || '「場所：特大部屋」の遊びはスタンダードプランでご利用いただけます。少人数プランの宴会・食事は1階の食堂をご利用ください。';
+      var compactRoomNote = item.dataset.compactNote || '特大部屋は、スタンダードプランで使えます。';
       noteText = noteText ? noteText + ' ' + compactRoomNote : compactRoomNote;
     }
     if (noteText) {

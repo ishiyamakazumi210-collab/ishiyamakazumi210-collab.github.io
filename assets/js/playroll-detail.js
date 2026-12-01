@@ -87,7 +87,7 @@
     var noteEl = dialog.querySelector('.top-v2-playdialog-note');
     var noteText = data.note || '';
     if (data.place === '特大部屋') {
-      var compactRoomNote = data.compactNote || '「場所：特大部屋」の遊びはスタンダードプランでご利用いただけます。少人数プランの宴会・食事は1階の食堂をご利用ください。';
+      var compactRoomNote = data.compactNote || '特大部屋は、スタンダードプランで使えます。';
       noteText = noteText ? noteText + ' ' + compactRoomNote : compactRoomNote;
     }
     noteEl.textContent = noteText;

@@ -16,6 +16,15 @@
         if (!dialog || typeof dialog.showModal !== 'function') { return; }
         document.body.classList.add('top-v2-playdialog-lock');
         dialog.showModal();
+        // 2026-12-01 開いたら一番上から見せる。ブラウザが窓の中の最初のボタン（部屋割りの窓では
+        // 真ん中あたりの「スタンダードプランの部屋割り」）を自動で選び、そこまで下がって開いていた
+        // （オーナー「少人数プランの方が画面に出てくるのが不自然。上から見せてほしい」）
+        var closeBtn = dialog.querySelector('[data-scene-dialog-close]');
+        if (closeBtn) {
+          try { closeBtn.focus({ preventScroll: true }); } catch (e) { closeBtn.focus(); }
+        }
+        dialog.scrollTop = 0;
+        (window.requestAnimationFrame || window.setTimeout)(function () { dialog.scrollTop = 0; });
       }
 
       opener.addEventListener('click', openDialog);

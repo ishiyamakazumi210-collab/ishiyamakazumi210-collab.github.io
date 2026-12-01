@@ -15524,3 +15524,27 @@ bx-w, bx-p { display: inline; }
     margin-inline: auto;
   }
 }
+
+/* 2026-12-01 料金・オプションの食事（昼食・夕食・朝食）の写真は、マスキングテープを貼らない（オーナー「料理のところのマスキングテープはいらない」） */
+#foodLunch .top-v2-menu-photo::before,
+#foodDinner .top-v2-menu-photo::before,
+#foodBreakfast .top-v2-menu-photo::before {
+  content: none !important;
+  display: none !important;
+}
+
+/* 2026-12-01 日帰りページの3つの手順をPCで均等に並べる */
+@media (min-width: 992px) {
+  #daytrip-flow .top-v2-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* 2026-12-01 遊びの一覧（スマホ3列）：Chrome では名前の長いカード（カタショーオリジナルテスト など）が
+   1語扱いで折れず、その列だけ広がっていた（オーナー「左側だけサイズ大きくておかしい」）。
+   列は必ず同じ幅にし、名前は列の中で折る（HTML 側でも <wbr> で折る位置を入れている） */
+@media (max-width: 767px) {
+  .top-v2-catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .top-v2-catalog-name { overflow-wrap: anywhere; }
+}
+
+/* 2026-12-01 遊びのカードの詳しい窓：説明は左寄せ（何行もある文は、真ん中寄せだと読みにくい。オーナー「文章量が多すぎて読みづらい」） */
+.top-v2-playdialog .top-v2-playdialog-note { text-align: left; }

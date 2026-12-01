@@ -1,0 +1,475 @@
+
+
+
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <!-- 計測（Googleタグマネージャー。今のkatasho.jp・予約ページ(ProX)と同じ箱）。本番の katasho.jp のときだけ読み込む。
+       公開プレビューや手元で動かすと確認作業のアクセスが混ざるため。data-event の付いた部品を押したら hp_click を送る（2026-11-21） -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    (function (w, d) {
+      if (/(^|\.)katasho\.jp$/.test(location.hostname)) {
+        w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var j = d.createElement('script');
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-MZC23TD';
+        var f = d.getElementsByTagName('script')[0];
+        f.parentNode.insertBefore(j, f);
+      }
+      d.addEventListener('click', function (e) {
+        var el = e.target && e.target.closest ? e.target.closest('a[data-event],button[data-event],summary[data-event],li[data-event],div[data-event]') : null;
+        if (!el) { return; }
+        w.dataLayer.push({ event: 'hp_click', click_id: el.getAttribute('data-event'), click_url: el.getAttribute('href') || '' });
+      }, true);
+    })(window, document);
+  </script>
+
+        <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
+
+
+        <link rel="stylesheet" href="/assets/wp/themes/katasho/style.css"/>
+        <link rel="stylesheet" href="/assets/wp/themes/katasho/lp-style.css"/>
+        <link rel="stylesheet" href="/assets/css/top-v2.css?v=20261201c"/>
+        <link rel="icon" href="/assets/wp/themes/katasho/asset/image/favicon.svg"/>
+        <link rel="mask-icon" href="/assets/wp/themes/katasho/asset/image/favicon_b.svg" color="#fff"/>
+
+        <script>
+          // Fix preventDefault for IE
+          (function () {
+            var workingDefaultPrevented = (function () {
+              var e = document.createEvent('CustomEvent')
+              e.initEvent('Bootstrap', true, true)
+              e.preventDefault()
+              return e.defaultPrevented
+            })()
+            if (!workingDefaultPrevented) {
+              var origPreventDefault = Event.prototype.preventDefault
+              Event.prototype.preventDefault = function () {
+                if (!this.cancelable) {
+                  return
+                }
+                origPreventDefault.call(this)
+                Object.defineProperty(this, 'defaultPrevented', {
+                  get: function () {
+                    return true
+                  },
+                  configurable: true
+                })
+              }
+            }
+          })()
+        </script>
+        <script>window.MSInputMethodContext && document.documentMode && document.write('<script src="https://cdn.jsdelivr.net/gh/nuxodin/ie11CustomProperties@4.1.0/ie11CustomProperties.min.js"><\/script>');</script>
+
+        <title>日帰り・撮影 - 遊んで泊まれる小学校 カタショー</title>
+<link rel="alternate" hreflang="ja" href="/daytrip/" />
+<link rel="alternate" hreflang="x-default" href="/daytrip/" />
+
+	<meta name="description" content="コスプレや写真撮影に、廃校の小学校を日帰りで使えます。日帰りプランは10:00〜21:00で1人から、平日・休日とも1人あたり4,900円、聖地巡礼（2時間の写真撮影）は1人2,000円です。" />
+	<meta name="robots" content="noindex,nofollow,noarchive" />
+	<link rel="canonical" href="https://katasho.jp/daytrip/" />
+		<meta property="og:locale" content="ja_JP" />
+		<meta property="og:site_name" content="遊んで泊まれる小学校 カタショー" />
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="日帰り・撮影 - 遊んで泊まれる小学校 カタショー" />
+		<meta property="og:description" content="コスプレや写真撮影に、廃校の小学校を日帰りで使えます。日帰りプランは10:00〜21:00で1人から、平日・休日とも1人あたり4,900円、聖地巡礼（2時間の写真撮影）は1人2,000円です。" />
+		<meta property="og:url" content="https://katasho.jp/daytrip/" />
+		<meta property="og:image" content="https://ishiyamakazumi210-collab.github.io/assets/img/og/top.jpg" />
+		<meta property="og:image:secure_url" content="https://ishiyamakazumi210-collab.github.io/assets/img/og/top.jpg" />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:title" content="日帰り・撮影 - 遊んで泊まれる小学校 カタショー" />
+		<meta name="twitter:description" content="コスプレや写真撮影に、廃校の小学校を日帰りで使えます。日帰りプランは10:00〜21:00で1人から、平日・休日とも1人あたり4,900円、聖地巡礼（2時間の写真撮影）は1人2,000円です。" />
+		<meta name="twitter:image" content="https://ishiyamakazumi210-collab.github.io/assets/img/og/top.jpg" />
+		<!-- 検索エンジン向けの情報（JSON-LD）。name は題名、パンくずは画面のパンくずと同じ名前。題名やパンくずを変えたらここも合わせる -->
+		<script type="application/ld+json">
+		{
+		  "@context": "https://schema.org",
+		  "@graph": [
+		    {
+		      "@type": "BreadcrumbList",
+		      "@id": "https://katasho.jp/daytrip/#breadcrumb",
+		      "itemListElement": [
+		        {
+		          "@type": "ListItem",
+		          "position": 1,
+		          "name": "トップ",
+		          "item": "https://katasho.jp/"
+		        },
+		        {
+		          "@type": "ListItem",
+		          "position": 2,
+		          "name": "日帰り・撮影"
+		        }
+		      ]
+		    },
+		    {
+		      "@type": "WebPage",
+		      "@id": "https://katasho.jp/daytrip/#webpage",
+		      "url": "https://katasho.jp/daytrip/",
+		      "name": "日帰り・撮影 - 遊んで泊まれる小学校 カタショー",
+		      "inLanguage": "ja",
+		      "isPartOf": {
+		        "@id": "https://katasho.jp/#website"
+		      },
+		      "about": {
+		        "@id": "https://katasho.jp/#lodging"
+		      },
+		      "breadcrumb": {
+		        "@id": "https://katasho.jp/daytrip/#breadcrumb"
+		      }
+		    }
+		  ]
+		}
+		</script>
+
+<link rel='dns-prefetch' href='//maxcdn.bootstrapcdn.com' />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='sbi_styles-css' href='/assets/wp/plugins/instagram-feed/css/sbi-styles.min.css' media='all' />
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<link rel='stylesheet' id='ctf_styles-css' href='/assets/wp/plugins/custom-twitter-feeds/css/ctf-styles.min.css' media='all' />
+<link rel='stylesheet' id='cff-css' href='/assets/wp/plugins/custom-facebook-feed/assets/css/cff-style.min.css' media='all' />
+<link rel='stylesheet' id='sb-font-awesome-css' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css?ver=7.0' media='all' />
+<link rel='stylesheet' id='wpml-legacy-horizontal-list-0-css' href='/assets/wp/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css' media='all' />
+<style id="wpml-legacy-horizontal-list-0-inline-css">
+.wpml-ls-statics-footer a, .wpml-ls-statics-footer .wpml-ls-sub-menu a, .wpml-ls-statics-footer .wpml-ls-sub-menu a:link, .wpml-ls-statics-footer li:not(.wpml-ls-current-language) .wpml-ls-link, .wpml-ls-statics-footer li:not(.wpml-ls-current-language) .wpml-ls-link:link {color:#444444;background-color:#ffffff;}.wpml-ls-statics-footer .wpml-ls-sub-menu a:hover,.wpml-ls-statics-footer .wpml-ls-sub-menu a:focus, .wpml-ls-statics-footer .wpml-ls-sub-menu a:link:hover, .wpml-ls-statics-footer .wpml-ls-sub-menu a:link:focus {color:#000000;background-color:#eeeeee;}.wpml-ls-statics-footer .wpml-ls-current-language > a {color:#444444;background-color:#ffffff;}.wpml-ls-statics-footer .wpml-ls-current-language:hover>a, .wpml-ls-statics-footer .wpml-ls-current-language>a:focus {color:#000000;background-color:#eeeeee;}
+/*# sourceURL=wpml-legacy-horizontal-list-0-inline-css */
+</style>
+
+<!-- Instagram Feed CSS -->
+<style type="text/css">
+#sb_instagram .sbi_no_js img{
+display: block !important;
+height: 17.5vw;
+}
+@media screen and (max-width: 800px){
+#sb_instagram .sbi_no_js img{
+height: 38vw;
+}
+}
+@media screen and (max-width: 480px){
+#sb_instagram .sbi_no_js img{
+height: 78vw;
+}
+}
+</style>
+<link rel="icon" href="/assets/wp/uploads/2023/09/cropped-校章映像用-32x32.png" sizes="32x32" />
+<link rel="icon" href="/assets/wp/uploads/2023/09/cropped-校章映像用-192x192.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/assets/wp/uploads/2023/09/cropped-校章映像用-180x180.png" />
+<meta name="msapplication-TileImage" content="/assets/wp/uploads/2023/09/cropped-校章映像用-270x270.png" />
+<noscript><style id="rocket-lazyload-nojs-css">.rll-youtube-player, [data-lazy-src]{display:none !important;}</style></noscript>
+
+<link rel="stylesheet" href="/static/local-preview.css">
+<script defer src="/static/local-preview.js"></script>
+<meta name="x-katasho-preview" content="new-page: 日帰り・撮影">
+</head>
+    <body>
+
+        <div class="l-wrapper">
+            <header class="l-header navbar navbar-expand-lg bg-transparent py-3 p-sm-4" id="header">
+                <div class="l-header_inner container-fluid justify-content-center">
+                    <a class="l-header_logo navbar-brand" href="/">
+                        <img src="/assets/wp/themes/katasho/asset/image/logo_header.svg" alt="カタショーロゴ" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/logo_header.svg" alt="カタショーロゴ" decoding="async"/></noscript>
+                    </a>
+                    <div class="l-header_cont container-fluid">
+                        <div class="l-header_contLeft">
+                            <a class="top-v2-header-textlogo" href="/">
+                                <span class="top-v2-header-textlogo-sub">遊んで泊まれる小学校</span>
+                                <span class="top-v2-header-textlogo-main">カタショー</span>
+                            </a>
+                        </div>
+                        <div class="l-header_contRight">
+                            <div class="l-header_btn">
+                                <div class="l-header_sns top-v2-header-sns">
+                                <ul class="l-header_snsList list-unstyled mb-0">
+                                    <li><a href="https://www.tiktok.com/@shizuoka_katasho" target="_blank">
+                                        <img src="/assets/img/sns-tiktok-header-2026.svg" alt="TikTok" decoding="async" /><noscript><img src="/assets/img/sns-tiktok-header-2026.svg" alt="TikTok" decoding="async"/></noscript>
+                                    </a></li>
+                                    <li><a href="https://www.instagram.com/shizuoka_katasho/" target="_blank">
+                                        <img src="/assets/wp/themes/katasho/asset/image/sns_instagram_header.svg" alt="Instagram" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/sns_instagram_header.svg" alt="Instagram" decoding="async"/></noscript>
+                                    </a></li>
+                                </ul>
+                            </div>
+                            <a href="https://www.489pro-x.com/ja/s/katasho/search/" class="l-header_btnReserve btn btn-orange btn-sm me-5 u-pc" id="headerBtnReserve">
+                予約<span class="u-sm">（空き状況）</span>
+              </a>
+                                <button class="l-header_btnMenu" type="button" data-bs-toggle="offcanvas" data-bs-target="#headerNav" aria-controls="headerNav">
+                                    <picture>
+                                        <source media="(max-width: 576px)" srcset="/assets/wp/themes/katasho/asset/image/icon_menu_sp.svg"/>
+                                        <img src="/assets/wp/themes/katasho/asset/image/icon_menu.svg" alt="" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/icon_menu.svg" alt="" decoding="async"/></noscript>
+                                    </picture>
+<span class="l-header_btnMenuLabel">メニュー</span>
+                                </button>
+                            </div>
+                            <div class="l-header_btn--fixed" id="menuFixed">
+                                <button class="l-header_btnMenu" type="button" data-bs-toggle="offcanvas" data-bs-target="#headerNav" aria-controls="headerNav">
+                                    <picture>
+                                        <source media="(max-width: 576px)" srcset="/assets/wp/themes/katasho/asset/image/icon_menu_white_sp.svg"/>
+                                        <img src="/assets/wp/themes/katasho/asset/image/icon_menu_white.svg" alt="" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/icon_menu_white.svg" alt="" decoding="async"/></noscript>
+                                    </picture>
+<span class="l-header_btnMenuLabel">メニュー</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <nav class="l-nav offcanvas offcanvas-end" id="headerNav" tabindex="-1" aria-labelledby="headerNavLabel">
+                <div class="l-nav_header offcanvas-header">
+                    <button class="l-nav_headerBtn btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="メニューを閉じる">
+                        <span class="l-nav_closeMark" aria-hidden="true"></span><span class="l-nav_closeLabel">とじる</span>
+                    </button>
+                  </div>
+                  <div class="l-nav_body offcanvas-body">
+                    <div class="l-nav_menu">
+                        <ul class="l-nav_menuList list-unstyled">
+                            <li class="nav-item ">
+                                <a class="l-nav_menuLink nav-link" href="/">トップ</a>
+                            </li>
+                            <li class="nav-item menu-item-has-children">
+                                <a class="l-nav_menuLink nav-link" href="/play/">学校で遊んで泊まる</a>
+                                <ul class="l-nav_menuSublist list-unstyled">
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/play/#catalog">あそび</a>
+                                    </li>
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/play/#eat">たべる</a>
+                                    </li>
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/play/#stay">とまる</a>
+                                    </li>
+                                    <li class="nav-item "><a class="l-nav_menuSublink nav-link active" href="/daytrip/">日帰り・撮影</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item menu-item-has-children">
+                                <a class="l-nav_menuLink nav-link" href="/#stay">誰と行く？</a>
+                                <ul class="l-nav_menuSublist list-unstyled">
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/friends/">卒業旅行・友達旅</a>
+                                    </li>
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/family/">家族でわいわい</a>
+                                    </li>
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/gasshuku/">サークル・ゼミ・部活の合宿</a>
+                                    </li>
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/kenshu/">研修・会議</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item l-nav_menuDivider" aria-hidden="true"></li>
+                            <li class="nav-item menu-item-has-children">
+                                <a class="l-nav_menuLink nav-link" href="/play/option/">料金・オプション</a>
+                                <ul class="l-nav_menuSublist list-unstyled">
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/play/option/#price">料金</a>
+                                    </li>
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/play/option/#food">食事</a>
+                                    </li>
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/play/option/#play">遊び</a>
+                                    </li>
+                                    <li class="nav-item ">
+                                        <a class="l-nav_menuSublink nav-link" href="/play/option/#spa">温泉</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="l-nav_menuLink nav-link" href="/map/">校内マップ</a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="l-nav_menuLink nav-link" href="/album/">クチコミ＆SNS</a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="l-nav_menuLink nav-link" href="/access/">アクセス</a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="l-nav_menuLink nav-link" href="/faq/">よくある質問</a>
+                            </li>
+                            <li class="nav-item l-nav_menuDivider" aria-hidden="true"></li>
+                            <li class="nav-item ">
+                                <a class="l-nav_menuLink nav-link" href="/about/">カタショーについて</a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="l-nav_menuLink nav-link" href="/contact/">お問い合わせ</a>
+                            </li>
+                        </ul>
+                        <a class="l-nav_cta" href="https://www.489pro-x.com/ja/s/katasho/search/" data-event="nav_reserve">空き状況を見る →</a>
+                        <p class="l-nav_tel">お電話：<a href="tel:080-7890-0388" data-event="nav_tel">080-7890-0388</a><span class="l-nav_telhours">電話受付時間 9:00〜21:00</span></p>
+                        <div class="l-header_navSns">
+                            <ul class="l-header_snsList list-unstyled mb-0">
+                                <li><a href="https://www.tiktok.com/@shizuoka_katasho" target="_blank">
+                                    <img src="/assets/img/sns-tiktok-header-2026.svg" alt="TikTok" decoding="async" /><noscript><img src="/assets/img/sns-tiktok-header-2026.svg" alt="TikTok" decoding="async"/></noscript>
+                                </a></li>
+                                <li><a href="https://www.instagram.com/shizuoka_katasho/" target="_blank">
+                                    <img src="/assets/wp/themes/katasho/asset/image/sns_instagram_header.svg" alt="Instagram" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/sns_instagram_header.svg" alt="Instagram" decoding="async"/></noscript>
+                                </a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <main class="l-main top-v2-model-main">
+                <div class="l-main_inner pb-lg-5">
+
+<nav class="top-v2-breadcrumb" aria-label="パンくず"><a href="/"><bx-w><bx-p>トップ</bx-p></bx-w></a><span>›</span><span aria-current="page"><bx-w><bx-p>日帰り・撮影</bx-p></bx-w></span></nav>
+
+<section class="top-v2-scene-section" style="padding-top:0;" id="hero">
+  <div class="top-v2-scene-hero">
+    <div>
+      <h1 class="top-v2-scene-h1logo top-v2-scene-h1text"><span class="top-v2-scene-title-mark"><bx-w><bx-p>日帰り・撮影</bx-p></bx-w></span></h1>
+      <p class="top-v2-scene-lead"><bx-w><bx-p>コスプレや</bx-p><bx-p>写真撮影に、</bx-p><bx-p>廃校の</bx-p><bx-p>小学校を</bx-p><bx-p>日帰りで</bx-p><bx-p>使えます。</bx-p></bx-w></p>
+    </div>
+    <div class="top-v2-scene-hero-photo">
+      <img src="/assets/img/play-cards/cosplay-classroom.jpg" alt="教室でのコスプレ撮影" width="480" height="258" loading="eager" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="top-v2-scene-section top-v2-scene-section--gray" id="price">
+  <div class="top-v2-scene-inner top-v2-scene-inner--narrow">
+    <h2 class="top-v2-scene-title"><span class="top-v2-scene-title-mark"><bx-w><bx-p>料金と</bx-p><bx-p>時間</bx-p></bx-w></span></h2>
+    <div class="top-v2-price-card top-v2-price-card--formal">
+      <h3 class="top-v2-formal-subtitle"><bx-w><bx-p>日帰りプラン</bx-p></bx-w></h3>
+      <p class="top-v2-formal-lead"><span class="top-v2-kinsoku">10:00〜21:00・1人から</span>　<span class="top-v2-kinsoku">平日・休日とも <span class="top-v2-nowrap">1人あたり <strong>4,900円</strong></span></span></p>
+      <p class="top-v2-formal-note"><bx-w><bx-p>コスプレ撮影などの</bx-p><bx-p>日帰り利用向けです。</bx-p></bx-w></p>
+    </div>
+    <div class="top-v2-price-card top-v2-price-card--formal">
+      <h3 class="top-v2-formal-subtitle"><bx-w><bx-p>聖地巡礼</bx-p></bx-w></h3>
+      <p class="top-v2-formal-lead"><bx-w><bx-p>2時間の</bx-p><bx-p>写真撮影</bx-p></bx-w>　<span class="top-v2-nowrap"><strong>1人2,000円</strong></span></p>
+      <p class="top-v2-formal-note"><bx-w><bx-p>利用されている</bx-p><bx-p>部屋には</bx-p><bx-p>入れません。</bx-p><bx-p>事前に</bx-p><bx-p>ご連絡ください。</bx-p></bx-w></p>
+    </div>
+    <p class="top-v2-formal-note"><bx-w><bx-p>※ 繁忙期</bx-p><bx-p>（夏休み・</bx-p><bx-p>春休み期間など）は、</bx-p><bx-p>日帰りの</bx-p><bx-p>利用を</bx-p><bx-p>止める</bx-p><bx-p>場合が</bx-p><bx-p>あります。</bx-p></bx-w></p>
+  </div>
+</section>
+
+<section class="top-v2-scene-section" id="daytrip-flow">
+  <div class="top-v2-scene-inner">
+    <h2 class="top-v2-scene-title"><span class="top-v2-scene-title-mark"><bx-w><bx-p>申し込みから</bx-p><bx-p>当日まで</bx-p></bx-w></span></h2>
+    <ol class="top-v2-flow" role="list">
+      <li><span class="top-v2-flow-num" aria-hidden="true">1</span><span><a class="top-v2-inline-link" href="/contact/" data-event="daytrip_contact_inline"><bx-w><bx-p>お問い合わせページ</bx-p></bx-w></a><bx-w><bx-p>から、</bx-p><bx-p>事前に</bx-p><bx-p>ご連絡ください。</bx-p></bx-w></span></li>
+      <li><span class="top-v2-flow-num" aria-hidden="true">2</span><span><bx-w><bx-p>当日の</bx-p><bx-p>受付は</bx-p><bx-p>職員室です。</bx-p></bx-w></span></li>
+      <li><span class="top-v2-flow-num" aria-hidden="true">3</span><span><bx-w><bx-p>お支払いは</bx-p><bx-p>当日の</bx-p><bx-p>現金です。</bx-p></bx-w></span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="top-v2-scene-section top-v2-scene-section--gray" id="photography">
+  <div class="top-v2-scene-inner top-v2-scene-inner--narrow">
+    <h2 class="top-v2-scene-title"><span class="top-v2-scene-title-mark"><bx-w><bx-p>撮影の</bx-p><bx-p>こと</bx-p></bx-w></span></h2>
+    <ul class="top-v2-stay-facts">
+      <li><strong><bx-w><bx-p>着替える</bx-p><bx-p>場所</bx-p></bx-w></strong>　<bx-w><bx-p>鍵を</bx-p><bx-p>かけられる</bx-p><bx-p>会議室を</bx-p><bx-p>用意できます。</bx-p></bx-w></li>
+      <li><strong><bx-w><bx-p>小道具</bx-p></bx-w></strong>　<bx-w><bx-p>ランドセル、</bx-p><bx-p>体操服、</bx-p><bx-p>制服</bx-p><bx-p>（学生服）、</bx-p><bx-p>給食白衣などを</bx-p><bx-p>無料で</bx-p><bx-p>使えます。</bx-p><bx-p>譲り合って</bx-p><bx-p>お使いください。</bx-p></bx-w></li>
+      <li><strong><bx-w><bx-p>三脚・ストロボ</bx-p></bx-w></strong>　<bx-w><bx-p>三脚や</bx-p><bx-p>ストロボ</bx-p><bx-p>（撮影用の</bx-p><bx-p>ライト）も</bx-p><bx-p>使えます。</bx-p></bx-w></li>
+      <li><strong>SNS</strong>　<bx-w><bx-p>撮った</bx-p><bx-p>写真や</bx-p><bx-p>動画は</bx-p><bx-p>SNSに</bx-p><bx-p>投稿できます。</bx-p></bx-w></li>
+      <li><strong><bx-w><bx-p>屋外の</bx-p><bx-p>くつ</bx-p></bx-w></strong>　<bx-w><bx-p>屋内で</bx-p><bx-p>使う</bx-p><bx-p>ときは、</bx-p><bx-p>靴底に</bx-p><bx-p>フェルトなどを</bx-p><bx-p>つけてください。</bx-p></bx-w></li>
+      <li><strong><bx-w><bx-p>海での</bx-p><bx-p>撮影</bx-p></bx-w></strong>　<bx-w><bx-p>海でも</bx-p><bx-p>撮影できます。</bx-p><bx-p>片浜の</bx-p><bx-p>海では、</bx-p><bx-p>趣味の</bx-p><bx-p>範囲での</bx-p><bx-p>撮影に</bx-p><bx-p>許可は</bx-p><bx-p>不要と</bx-p><bx-p>確認しています。</bx-p></bx-w></li>
+    </ul>
+  </div>
+</section>
+
+<section class="top-v2-scene-section" id="stay">
+  <div class="top-v2-scene-inner top-v2-scene-inner--narrow">
+    <h2 class="top-v2-scene-title"><span class="top-v2-scene-title-mark"><bx-w><bx-p>泊まりも</bx-p><bx-p>できます</bx-p></bx-w></span></h2>
+    <p><bx-w><bx-p>朝の</bx-p><bx-p>校舎や</bx-p><bx-p>海も</bx-p><bx-p>撮りたい</bx-p><bx-p>ときは、</bx-p><bx-p>泊まりも</bx-p><bx-p>できます。</bx-p></bx-w></p>
+    <p><a class="top-v2-inline-link" href="/play/"><bx-w><bx-p>学校で</bx-p><bx-p>遊んで</bx-p><bx-p>泊まる</bx-p><bx-p> →</bx-p></bx-w></a></p>
+  </div>
+</section>
+
+<div class="top-v2-scene-section top-v2-scene-section--gray top-v2-scene-finalcta" id="cta">
+  <img class="top-v2-finalcta-figure" src="/assets/wp/themes/katasho/asset/image/btn_reserve_image.png" alt="" aria-hidden="true" loading="lazy">
+  <div class="top-v2-scene-inner">
+    <span class="reserve-cta"><a class="btn btn-orange top-v2-cta-big" href="/contact/" data-event="daytrip_contact"><bx-w><bx-p>日帰りの</bx-p><bx-p>お問い合わせ</bx-p></bx-w></a></span>
+  </div>
+</div>
+
+                </div>
+            </main>
+            <footer class="l-footer text-white py-5" id="footer">
+                <div class="l-footer_inner container">
+                    <div class="row">
+                        <div class="col-lg-8 mb-3 mb-lg-0">
+                            <div class="l-footer_info">
+                                <div class="l-footer_logo"><a href="/"><img src="/assets/wp/themes/katasho/asset/image/logo_footer.svg" alt="カタショー" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/logo_footer.svg" alt="カタショー" decoding="async"/></noscript></a></div>
+                                <div class="l-footer_name">
+                                    <p class="mb-0 fw-bold">遊んで泊まれる小学校　カタショー</p>
+                                </div>
+                                <div class="l-footer_address">
+                                    <p class="mb-0">静岡県牧之原市片浜1216-1</p>
+                                    <p class="mb-0">カタショー・ワンラボ内</p>
+                                    <p class="mb-0 l-footer_tel"><a href="tel:080-7890-0388" data-event="footer_tel">080-7890-0388</a><span class="l-footer_telhours">（電話受付時間 9:00〜21:00）</span></p>
+                                </div>
+                            </div>
+                            <div class="l-footer_contact">
+                                <div class="l-footer_sns">
+                                    <div class="l-footer_snsTitle"><img src="/assets/wp/themes/katasho/asset/image/text_followus.svg" alt="FOLLOW US" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/text_followus.svg" alt="FOLLOW US" decoding="async"/></noscript>
+                                    </div>
+                                    <ul class="l-footer_snsList list-unstyled mb-0">
+                                        <li><a href="https://www.tiktok.com/@shizuoka_katasho" target="_blank"><img src="/assets/img/sns-tiktok-footer-2026.svg" alt="TikTok" decoding="async" /><noscript><img src="/assets/img/sns-tiktok-footer-2026.svg" alt="TikTok" decoding="async"/></noscript></a></li>
+                                        <li><a href="https://www.instagram.com/shizuoka_katasho/" target="_blank"><img src="/assets/wp/themes/katasho/asset/image/sns_instagram.svg" alt="Instagram" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/sns_instagram.svg" alt="Instagram" decoding="async"/></noscript></a></li>
+                                    </ul>
+                                </div>
+                                <div class="l-footer_contact"><a class="btn btn-outline-white" id="footerBtnContact" href="/contact/">お問い合わせ</a></div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 d-flex">
+                            <div class="l-footer_copy">
+                                <p class="text-center text-lg-end mb-1"><small><a href="/privacy/">プライバシーポリシー</a></small></p>
+                                <p class="text-center text-lg-end mb-0"><small>&copy; 2021-2026 <a href="https://makilabo.jp/" target="_blank" rel="noopener">株式会社マキノハラボ</a></small></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="l-footer_reserve" id="reserveFixed">
+                    <a href="https://www.489pro-x.com/ja/s/katasho/search/" class="l-footer_reserveLink" id="footerBtnReserve">
+                      <div class="l-footer_reserveBtn">
+                        <picture>
+                          <source media="(max-width: 991px)" srcset="/assets/wp/themes/katasho/asset/image/btn_reserve_sp.svg"/>
+                          <img src="/assets/wp/themes/katasho/asset/image/btn_reserve.svg" alt="予約（空き状況）" decoding="async" /><noscript><img src="/assets/wp/themes/katasho/asset/image/btn_reserve.svg" alt="予約（空き状況）" decoding="async"/></noscript>
+                        </picture>
+                      </div>
+                      <div class="l-footer_reserveImage u-pc"><img src="/assets/wp/themes/katasho/asset/image/btn_reserve_image.png" alt="" decoding="async" loading="lazy" /><noscript><img src="/assets/wp/themes/katasho/asset/image/btn_reserve_image.png" alt="" decoding="async"/></noscript>
+                      </div>
+                    </a>
+                  </div>
+                <!-- スマホの予約バー（2026-11-21）。CSSは top-v2.css 末尾、出し入れと「いまの計算」の表示は reserve-bar.js -->
+                <div class="reserve-bar" id="reserveBar" role="region" aria-label="予約のご案内">
+                  <p class="reserve-bar-text"><span class="reserve-bar-label" id="reserveBarLabel" hidden></span><span class="reserve-bar-main" id="reserveBarMain">1人 7,900円〜</span><span class="reserve-bar-cond" id="reserveBarCond">※平日・少人数プラン</span></p>
+                  <a href="https://www.489pro-x.com/ja/s/katasho/search/" class="btn btn-orange reserve-bar-cta" data-event="bar_reserve">空き状況を見る</a>
+                </div>
+                <script src="/assets/js/reserve-bar.js?v=20261125a" defer></script>
+            </footer>
+        </div>
+
+        <script src="/assets/wp/themes/katasho/asset/js/bundle.js" async></script>
+        <script>
+          document.addEventListener('DOMContentLoaded', function () {
+            var main = document.getElementById('reserveBarMain');
+            var condition = document.getElementById('reserveBarCond');
+            var button = document.querySelector('#reserveBar .reserve-bar-cta');
+
+            if (main) main.textContent = '1人 4,900円';
+            if (condition) condition.textContent = '※日帰り・平日休日とも';
+            if (button) {
+              button.setAttribute('href', '/contact/');
+              button.textContent = '日帰りのお問い合わせ';
+              button.setAttribute('data-event', 'daytrip_bar_contact');
+            }
+          });
+        </script>
+    </body>
+</html>
